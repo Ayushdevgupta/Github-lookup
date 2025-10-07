@@ -1,0 +1,123 @@
+@import "../../Assets/constants.scss";
+
+/* --- Page Layout --- */
+.trending-page-container {
+  padding-top: 100px; // Pushes content down below the fixed navbar
+  padding-bottom: 2rem;
+}
+
+.particles3 {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: -1; // Ensures particles stay in the background
+}
+
+/* --- Autocomplete Search Bar --- */
+.autocomplete {
+  background-color: white;
+  border-radius: 10px;
+  padding: 0 1rem;
+  margin-bottom: 2rem; // Space above the repo list
+}
+
+.textfield1 {
+  padding: 0;
+  background-color: white;
+  outline: none;
+  border: none;
+  border-radius: 0px;
+}
+
+/* --- Repository Card Styles --- */
+.repositories {
+  background-color: #1e2742;
+  color: white;
+  margin-top: 1.5rem;
+  padding: 1.5rem;
+  border-radius: 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem; // Spaces the name, info, and description
+}
+
+.repositoryName {
+  text-decoration: none;
+  text-transform: capitalize;
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: #728af4;
+  &:hover {
+    text-decoration: underline;
+  }
+}
+
+.repoInfo {
+  display: flex;
+  flex-wrap: wrap; // Allows badges to wrap on small screens
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.badge {
+  padding: 0.25rem 0.75rem;
+  border-radius: 1rem;
+  font-size: 0.8rem;
+  display: flex;
+  align-items: center;
+  gap: 0.25rem;
+}
+
+.starBadge {
+  background-color: #c2385d;
+}
+
+.forkBadge {
+  background-color: #f58335;
+}
+
+.desc {
+  font-size: 0.9rem;
+  color: #a2a2a3;
+}
+
+/* --- Loader and Button --- */
+.sunspotLoader {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 70vh;
+}
+
+.load-more-container {
+  display: flex;
+  justify-content: flex-end;
+  padding-top: 1rem;
+}
+
+.loadbtn {
+  border: none;
+  outline: none;
+  padding: 0.75rem 1.5rem;
+  border-radius: 8px;
+  background: linear-gradient(to top right, #728af4, #a1b2ff, #c0cbfc);
+  transition: background 0.3s ease;
+  &:hover {
+    cursor: pointer;
+    background: linear-gradient(to top right, #c0cbfc, #a1b2ff, #728af4);
+  }
+}
+
+/* --- Animation Styles (CRUCIAL) --- */
+.fade-in-hidden {
+  opacity: 0;
+  transform: translateY(20px);
+  transition: opacity 0.6s ease-out, transform 0.6s ease-out;
+}
+
+.fade-in-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
