@@ -26,7 +26,7 @@ const RepoCard = ({ repo }) => {
     threshold: 0.1,
   });
 
-  const animationClass = inView ? 'fade-in-visible' : 'fade-in-hidden';
+  const animationClass = inView ? "fade-in-visible" : "fade-in-hidden";
 
   return (
     <div
@@ -90,7 +90,7 @@ const Trending = () => {
         setVisibleRepos(res.data.items.slice(0, 10));
         setVisibleCount(10);
       } catch (e) {
-        console.error("Failed to fetch repositories:", e);
+        console.error("Failed to fetch repositories:", e.message);
       } finally {
         setIsLoading(false);
       }
@@ -115,7 +115,7 @@ const Trending = () => {
       </div>
     );
   }
-  
+
   // This is the updated JSX layout
   return (
     <div className="trending-page-container">
@@ -150,7 +150,7 @@ const Trending = () => {
             <RepoCard repo={repo} key={repo.id} />
           ))}
         </div>
-        
+
         {visibleCount < allRepos.length && (
           <div className="load-more-container">
             <button onClick={loadMore} className="loadbtn">

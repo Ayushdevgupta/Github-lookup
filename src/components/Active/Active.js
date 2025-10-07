@@ -89,7 +89,7 @@ const Active = () => {
         setAllUsers(detailedUsers);
         setVisibleUsers(detailedUsers.slice(0, 10));
       } catch (error) {
-        console.error("Error fetching GitHub users:", error);
+        console.error("Error fetching GitHub users:", error.message);
       } finally {
         setIsLoading(false);
       }
