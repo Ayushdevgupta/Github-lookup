@@ -1,70 +1,59 @@
-# Getting Started with Create React App
+# 🚀 GitHub Lookup
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+> A sleek and modern **GitHub clone** crafted with **React** and **Redux**, allowing users to seamlessly explore repositories, search user profiles, and view contribution insights — all through the GitHub API.
 
-## Available Scripts
+---
 
-In the project directory, you can run:
+## 🌐 Live Demo
 
-### `npm start`
+🔗 **[View Deployed App Here](https://github-lookup-seven.vercel.app/)**  
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in the browser.
 
-The page will reload if you make edits.\
-You will also see any lint errors in the console.
+---
 
-### `npm test`
+## 🖼️ Preview
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+![GitHub Lookup Preview](https://github.com/Ayushdevgupta/Github-lookup/blob/main/src/Assets/github-lookup.png?raw=true)
 
-### `npm run build`
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+---
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+## ✨ Features
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+- 🔍 **User Search:** Instantly find GitHub users and view detailed profiles.  
+- 📁 **Repository Explorer:** Browse user repositories, including stars, forks, and descriptions.  
+- 🌐 **Responsive UI:** Beautiful, responsive design optimized for all devices.  
+- ⚡ **State Management:** Efficient data flow powered by **Redux Toolkit**.  
+- 🧭 **Routing:** Smooth navigation using **React Router**.  
+- 🔄 **API Integration:** Real-time GitHub data fetched via the **GitHub REST API**.
 
-### `npm run eject`
+---
 
-**Note: this is a one-way operation. Once you `eject`, you can’t go back!**
+## 🧰 Tech Stack
 
-If you aren’t satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+| Technology | Purpose |
+|-------------|----------|
+| ⚛️ React | Frontend library |
+| 🧩 Redux Toolkit | State management |
+| 🌍 GitHub REST API | Data source |
+| 🎨 Tailwind CSS / Styled Components | UI styling |
+| 🚦 React Router | Page navigation |
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you’re on your own.
+---
 
-You don’t have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn’t feel obligated to use this feature. However we understand that this tool wouldn’t be useful if you couldn’t customize it when you are ready for it.
+## 🛠️ Installation & Setup
 
-## Learn More
+Follow these steps to run the project locally:
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+```bash
+# 1️⃣ Clone the repository
+git clone https://github.com/Ayushdevgupta/Github-lookup.git
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+# 2️⃣ Navigate into the project folder
+cd Github-lookup
 
-### Code Splitting
+# 3️⃣ Install dependencies
+npm install
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
-
-### Analyzing the Bundle Size
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
-
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+# 4️⃣ Start the development server
+npm start
